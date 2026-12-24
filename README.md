@@ -1,4 +1,4 @@
-# Indigo
+# AI at Home
 
 **The part that keeps a small voice assistant honest.**
 
@@ -20,12 +20,14 @@ Don't let the model act. Let plain code act, and let the model talk.
 
 The phrase book can only learn things that are easy to undo: sound, music, the screen, the time. Never reminders or lists.
 
+The wake words in the code are "hey indigo", the name our assistant answers to. Change them to yours.
+
 ## Try it
 
 You need a Java JDK (version 8 or newer).
 
 ```bash
-git clone https://github.com/cgomez1365/indigo.git && cd indigo && ./try.sh
+git clone https://github.com/cgomez1365/ai-at-home.git && cd ai-at-home && ./try.sh
 ```
 
 ```
@@ -50,7 +52,7 @@ Run the tests with `./test.sh`.
 | `Guard.java` | stops a model claiming it did something |
 | `WakePhrase.java` | wake words for a speech recognizer such as Vosk |
 | `VoiceEndpointer.java` | decides when you have finished talking, so you are not cut off |
-| `Indigo.java` | the type-and-see program above |
+| `AtHome.java` | the type-and-see program above |
 
 Pure Java, no libraries, and no network calls in this code.
 

@@ -1,4 +1,4 @@
-package com.brokengear.indigo;
+package com.brokengear.aiathome;
 
 import java.io.BufferedReader;
 import java.io.File;

@@ -1,4 +1,4 @@
-package com.brokengear.indigo;
+package com.brokengear.aiathome;
 
 import java.io.BufferedReader;
 import java.io.File;
@@ -11,13 +11,13 @@ import java.util.Locale;
 import java.util.TimeZone;
 
 /** Type what you would say. See what the code does with it, and when a model would be asked at all. */
-public final class Indigo {
+public final class AtHome {
     private final Phrasebook book;
     private final List<Phrasebook.Turn> turns = new ArrayList<>();
     private String lastAsked = "";
     private long clock;
 
-    Indigo(File memory) {
+    AtHome(File memory) {
         book = new Phrasebook(memory);
     }
 
@@ -62,9 +62,9 @@ public final class Indigo {
     }
 
     public static void main(String[] args) throws Exception {
-        Indigo indigo = new Indigo(new File("phrasebook.tsv"));
+        AtHome home = new AtHome(new File("phrasebook.tsv"));
         if (args.length > 0) {
-            System.out.println(indigo.hear(String.join(" ", args)));
+            System.out.println(home.hear(String.join(" ", args)));
             return;
         }
         System.out.println("Type what you would say. Empty line to quit.");
@@ -74,7 +74,7 @@ public final class Indigo {
             System.out.flush();
             String line = in.readLine();
             if (line == null || line.trim().isEmpty()) return;
-            System.out.println(indigo.hear(line.trim()));
+            System.out.println(home.hear(line.trim()));
         }
     }
 }

@@ -1,4 +1,4 @@
-package com.brokengear.indigo;
+package com.brokengear.aiathome;
 
 /**
  * Decides when a spoken command is over: 2.5 s with no new words after speech began (5 s when the sentence

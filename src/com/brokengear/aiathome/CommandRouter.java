@@ -1,4 +1,4 @@
-package com.brokengear.indigo;
+package com.brokengear.aiathome;
 
 import java.util.ArrayList;
 import java.util.Calendar;

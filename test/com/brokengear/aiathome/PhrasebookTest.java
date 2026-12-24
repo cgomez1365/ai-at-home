@@ -1,4 +1,4 @@
-package com.brokengear.indigo;
+package com.brokengear.aiathome;
 
 import java.io.File;
 import java.util.ArrayList;
@@ -98,7 +98,7 @@ public final class PhrasebookTest {
 
         File m = File.createTempFile("demo", ".tsv");
         m.delete();
-        Indigo demo = new Indigo(m);
+        AtHome demo = new AtHome(m);
         check("demo code", demo.hear("volume up").startsWith("code: music volume"), "");
         check("demo book", demo.hear("speak up").startsWith("phrase book:"), "");
         check("demo model", demo.hear("volume upper").startsWith("model:"), "");
